@@ -10,11 +10,15 @@ Most of my code is in private repositories because it runs real businesses. This
 
 ## Now
 
-**ERP for a jewelry wholesale and retail group** · in production since October 2026
+I'm the only engineer for a small group of jewelry companies and the businesses inside them. I build whatever system the group needs next, and the ERP is at the center of it.
 
-I'm the sole engineer on a full rewrite of a legacy ASP.NET and SQL Server admin. It is now the company's system of record: catalogue, inventory, transfers, invoicing, payments, returns, HR, analytics, and portals for suppliers and resellers.
+**ERP for the group** · in production since October 2026
 
-Built with Django, PostgreSQL and DigitalOcean, with an automated test suite that gates every change.
+A full rewrite of a legacy ASP.NET and SQL Server admin that is now the group's system of record: catalogue, inventory, transfers, invoicing, payments, returns, HR, analytics, and portals for suppliers and resellers.
+
+- 1,850 commits and 701 merged pull requests since August 2026
+- About 4,900 automated tests across 29 Django apps
+- Django · PostgreSQL · DigitalOcean
 
 **Commerce platform for the same group** · in development
 
@@ -22,9 +26,9 @@ Orders across several businesses, a lay-away installment engine that matches the
 
 ## Earlier
 
-**Data platform for a US contractor-marketing agency** · delivered mid-2026
+**Data platform for a US contractor-marketing agency** · contract, 2026
 
-Moved the agency's company data from Airtable to managed PostgreSQL, and built a private dashboard for the team. Node · Express · PostgreSQL · Python.
+Moved 179,076 records in 29 tables from Airtable to managed PostgreSQL, and built a private dashboard for the team. Node · Express · PostgreSQL · Python.
 
 ## Personal tools
 
@@ -45,4 +49,4 @@ Python · Django · PostgreSQL · SQLite · TypeScript · React · Next.js · PH
 
 ## Contact
 
-[itsshin.dev](https://itsshin.dev) (being rebuilt) · email to come
+[itsshin.dev](https://itsshin.dev) · [LinkedIn](https://www.linkedin.com/in/matthew-garcia-a1b636347/) · jeffmathewg@gmail.com
